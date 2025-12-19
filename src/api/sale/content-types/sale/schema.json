@@ -15,7 +15,8 @@
       "type": "datetime"
     },
     "total": {
-      "type": "decimal"
+      "type": "decimal",
+      "required": true
     },
     "customer_name": {
       "type": "string"
@@ -24,6 +25,31 @@
       "type": "component",
       "component": "shared.saleitem",
       "repeatable": true
+    },
+    "invoice_number": {
+      "type": "string",
+      "required": true
+    },
+    "notes": {
+      "type": "text"
+    },
+    "customer_email": {
+      "type": "email",
+      "required": true
+    },
+    "customer_phone": {
+      "type": "string",
+      "required": true
+    },
+    "subtotal": {
+      "type": "decimal",
+      "required": true
+    },
+    "discount_amount": {
+      "type": "decimal"
+    },
+    "tax_amount": {
+      "type": "decimal"
     }
   }
 }
